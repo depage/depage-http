@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file    Eequest.php
+ * @file    Request.php
  * @brief   http request class
  *
  * @author  Frank Hellenkamp <jonas@depage.net>

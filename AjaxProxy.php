@@ -1,6 +1,6 @@
 <?php
 /**
- * @file    ajaxproxy.php
+ * @file    AjaxProxy.php
  * @brief   ajaxproxy class to circumvent same origin policy for cross domain ajax calls
  *
  * @author  Frank Hellenkamp <jonas@depage.net>
