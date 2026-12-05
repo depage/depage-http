@@ -18,7 +18,8 @@
     },
 
     "require": {
-        "php": " >= 5.3"
+        "php": " >= 5.3",
+        "ext-curl": "*"
     },
     "require-dev": {
         "php-cs-fixer/shim": "^3.86",
