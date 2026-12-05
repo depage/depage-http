@@ -14,14 +14,18 @@
     "require": {
         "php": " >= 5.3"
     },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5"
+    },
     "autoload": {
-        "psr-4": { "Depage\\Http\\": "" }
+        "psr-4": {
+            "Depage\\Http\\": ""
+        }
     },
     "support": {
         "email": "info@depage.net",
         "source": "https://github.com/depage/depage-http",
         "issues": "https://github.com/depage/depage-http/issues"
-
     },
     "time": "2015-06-03",
     "license": [
